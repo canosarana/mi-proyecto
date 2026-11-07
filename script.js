@@ -9,3 +9,13 @@ openLoginButton.addEventListener("click", () => {
 closeLoginButton.addEventListener("click", () => {
   loginDialog.close();
 });
+
+document.querySelectorAll(".favorite-button").forEach((button) => {
+  button.addEventListener("click", () => {
+    const active = button.classList.toggle("active");
+
+    button.setAttribute("aria-pressed", active);
+
+    button.textContent = active ? "♥" : "♡";
+  });
+});
