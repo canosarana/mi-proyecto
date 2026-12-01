@@ -218,6 +218,11 @@ input {
   --label-color: #fff1dc;
   --art-color: #f7e5df;
 }
+.wine-card--brown {
+  --bottle-color: #3f3832;
+  --label-color: #cf9339;
+  --art-color: #f7e5df;
+}
 
 .bottle-art {
   height: 175px;
